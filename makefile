@@ -1,4 +1,4 @@
-VERBOSE ?= /home/thetrung/Documents/verbose-lang/verbose
+VERBOSE ?= verbose
 CXX ?= clang++
 CC ?= clang
 AR ?= ar
