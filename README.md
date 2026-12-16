@@ -1,6 +1,6 @@
 # verbose-openSKP
 
-Idiomatic **VerBose-Lang (`v0.7.0+`)** C ABI wrapper around **[OpenSKP](https://github.com/iamahsanmehmood/openskp)** (MIT) for loading SketchUp (`.skp`) files natively on Linux, macOS, and Windows—with **zero SketchUp SDK or CMake dependency**.
+Idiomatic **VerBose-Lang (`v0.18.3+`)** C ABI wrapper around **[OpenSKP](https://github.com/iamahsanmehmood/openskp)** (MIT) for loading SketchUp (`.skp`) files natively on Linux, macOS, and Windows—with **zero SketchUp SDK or CMake dependency**.
 
 ## Features
 
