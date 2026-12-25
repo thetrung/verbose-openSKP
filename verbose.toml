@@ -9,3 +9,4 @@ repository = "https://github.com/thetrung/verbose-openSKP"
 include_dir = "src"
 entry = "openskp.vb"
 c_libs = ["verbose_openskp", "stdc++", "m"]
+build_cmd = "make -j$(nproc) lib"
